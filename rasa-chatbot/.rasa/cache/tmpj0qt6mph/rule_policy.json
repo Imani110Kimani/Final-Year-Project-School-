@@ -1,0 +1,50 @@
+{
+  "lookup": {
+    "rules": {
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_turnaround_time\"}}]": "utter_ask_turnaround_time",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_turnaround_time\"}}, {\"prev_action\": {\"action_name\": \"utter_ask_turnaround_time\"}, \"user\": {\"intent\": \"ask_turnaround_time\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_order_process\"}}]": "utter_ask_order_process",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_order_process\"}}, {\"prev_action\": {\"action_name\": \"utter_ask_order_process\"}, \"user\": {\"intent\": \"ask_order_process\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_services\"}}]": "utter_ask_services",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_services\"}}, {\"prev_action\": {\"action_name\": \"utter_ask_services\"}, \"user\": {\"intent\": \"ask_services\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_payment_methods\"}}]": "utter_ask_payment_methods",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_payment_methods\"}}, {\"prev_action\": {\"action_name\": \"utter_ask_payment_methods\"}, \"user\": {\"intent\": \"ask_payment_methods\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_opening_hours\"}}]": "utter_ask_opening_hours",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_opening_hours\"}}, {\"prev_action\": {\"action_name\": \"utter_ask_opening_hours\"}, \"user\": {\"intent\": \"ask_opening_hours\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_pickup_delivery\"}}]": "utter_ask_pickup_delivery",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_pickup_delivery\"}}, {\"prev_action\": {\"action_name\": \"utter_ask_pickup_delivery\"}, \"user\": {\"intent\": \"ask_pickup_delivery\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_contact\"}}]": "utter_ask_contact",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_contact\"}}, {\"prev_action\": {\"action_name\": \"utter_ask_contact\"}, \"user\": {\"intent\": \"ask_contact\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_prices\"}}]": "utter_ask_prices",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_prices\"}}, {\"prev_action\": {\"action_name\": \"utter_ask_prices\"}, \"user\": {\"intent\": \"ask_prices\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_location\"}}]": "utter_ask_location",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_location\"}}, {\"prev_action\": {\"action_name\": \"utter_ask_location\"}, \"user\": {\"intent\": \"ask_location\"}}]": "action_listen"
+    },
+    "rule_only_slots": [],
+    "rule_only_loops": [],
+    "rules_for_loop_unhappy_path": {},
+    "rules_not_in_stories": [
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_contact\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_services\"}}, {\"prev_action\": {\"action_name\": \"utter_ask_services\"}, \"user\": {\"intent\": \"ask_services\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_opening_hours\"}}, {\"prev_action\": {\"action_name\": \"utter_ask_opening_hours\"}, \"user\": {\"intent\": \"ask_opening_hours\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_turnaround_time\"}}, {\"prev_action\": {\"action_name\": \"utter_ask_turnaround_time\"}, \"user\": {\"intent\": \"ask_turnaround_time\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_payment_methods\"}}, {\"prev_action\": {\"action_name\": \"utter_ask_payment_methods\"}, \"user\": {\"intent\": \"ask_payment_methods\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_prices\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_prices\"}}, {\"prev_action\": {\"action_name\": \"utter_ask_prices\"}, \"user\": {\"intent\": \"ask_prices\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_location\"}}, {\"prev_action\": {\"action_name\": \"utter_ask_location\"}, \"user\": {\"intent\": \"ask_location\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_opening_hours\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_order_process\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_payment_methods\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_location\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_contact\"}}, {\"prev_action\": {\"action_name\": \"utter_ask_contact\"}, \"user\": {\"intent\": \"ask_contact\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_services\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_pickup_delivery\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_turnaround_time\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_pickup_delivery\"}}, {\"prev_action\": {\"action_name\": \"utter_ask_pickup_delivery\"}, \"user\": {\"intent\": \"ask_pickup_delivery\"}}]",
+      "predicting default action with intent restart",
+      "predicting default action with intent session_start",
+      "predicting default action with intent back",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"ask_order_process\"}}, {\"prev_action\": {\"action_name\": \"utter_ask_order_process\"}, \"user\": {\"intent\": \"ask_order_process\"}}]"
+    ]
+  }
+}

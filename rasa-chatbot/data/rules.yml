@@ -1,0 +1,48 @@
+version: "3.1"
+
+rules:
+
+- rule: Respond to price inquiry
+  steps:
+  - intent: ask_prices
+  - action: utter_ask_prices
+
+- rule: Respond to opening hours inquiry
+  steps:
+  - intent: ask_opening_hours
+  - action: utter_ask_opening_hours
+
+- rule: Respond to order process inquiry
+  steps:
+  - intent: ask_order_process
+  - action: utter_ask_order_process
+
+- rule: Respond to pickup and delivery inquiry
+  steps:
+  - intent: ask_pickup_delivery
+  - action: utter_ask_pickup_delivery
+
+- rule: Respond to payment methods inquiry
+  steps:
+  - intent: ask_payment_methods
+  - action: utter_ask_payment_methods
+
+- rule: Respond to services inquiry
+  steps:
+  - intent: ask_services
+  - action: utter_ask_services
+
+- rule: Respond to location inquiry
+  steps:
+  - intent: ask_location
+  - action: utter_ask_location
+
+- rule: Respond to turnaround time inquiry
+  steps:
+  - intent: ask_turnaround_time
+  - action: utter_ask_turnaround_time
+
+- rule: Respond to contact inquiry
+  steps:
+  - intent: ask_contact
+  - action: utter_ask_contact

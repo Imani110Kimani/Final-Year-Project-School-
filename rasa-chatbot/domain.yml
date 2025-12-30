@@ -1,0 +1,124 @@
+version: "3.1"
+intents:
+  - greet
+  - goodbye
+  - affirm
+  - deny
+  - mood_great
+  - mood_unhappy
+  - bot_challenge
+  - ask_prices
+  - ask_opening_hours
+  - ask_order_process
+  - ask_pickup_delivery
+  - ask_payment_methods
+  - ask_services
+  - ask_location
+  - ask_turnaround_time
+  - ask_contact
+  - order_pickup
+
+responses:
+  utter_greet:
+    - text: "Hey! How are you?"
+  utter_cheer_up:
+    - text: "Here is something to cheer you up:"
+      image: "https://i.imgur.com/nGF1K8f.jpg"
+  utter_did_that_help:
+    - text: "Did that help you?"
+  utter_happy:
+    - text: "Great, carry on!"
+  utter_goodbye:
+    - text: "Bye! Have a nice day."
+  utter_iamabot:
+    - text: "I am a bot, powered by Rasa."
+  utter_ask_prices:
+    - text: "Our laundry prices start at Ksh 200 per shirt. For a full price list, please visit our website or ask for a specific item."
+  utter_ask_opening_hours:
+    - text: "We are open Monday to Saturday, 8am to 7pm. Closed on Sundays and public holidays."
+  utter_ask_order_process:
+    - text: "To place an order, just tell us what you need washed and your location. We'll arrange pickup and delivery!"
+  utter_ask_pickup_delivery:
+    - text: "Yes, we offer pickup and delivery services within Nairobi. Delivery is free for orders above Ksh 1000."
+  utter_ask_payment_methods:
+    - text: "You can pay via Mpesa, cash, or card. Our till number is 123456."
+  utter_ask_services:
+    - text: "We offer washing, ironing, dry cleaning, carpet and shoe cleaning, and more."
+  utter_services_offered:
+    - text: "We offer Wash & Fold, Dry Cleaning, Ironing, and Room Service for clothes, bedding, and shoes."
+  utter_turnaround_time:
+    - text: "Most laundry is ready within 24 hours. Large items like duvets may take a bit longer."
+  utter_price_inquiry:
+    - text: "You can view our full price list in the app or ask for the price of a specific service here."
+  utter_operating_hours:
+    - text: "We operate from 8:00 AM to 8:00 PM, Monday to Saturday."
+  utter_contact_support:
+    - text: "You can reach our support team at support@chapchaplaundry.com or call 0712-345-678."
+  utter_cancel_order:
+    - text: "To cancel an order, please provide your order ID or contact support as soon as possible."
+  utter_change_pickup_time:
+    - text: "To change your pickup time, just let us know your order ID and the new preferred time."
+  utter_lost_items:
+    - text: "If you think an item is missing, please contact us immediately with your order details and we’ll investigate."
+  utter_special_instructions:
+    - text: "You can add special instructions for your laundry during the order process or let us know here."
+  utter_discounts:
+    - text: "We occasionally offer discounts and promotions. Check the app or ask here for current offers!"
+  utter_ask_location:
+    - text: "We are located in Nairobi CBD, but we serve all surrounding areas with pickup and delivery."
+  utter_ask_turnaround_time:
+    - text: "Most laundry is ready within 24 hours. Large items like duvets may take a bit longer."
+  utter_ask_contact:
+    - text: "You can call us at 0712 345678, WhatsApp, or email info@chapchaplaundry.co.ke."
+
+  utter_order_pickup:
+    - text: "Sure! I can help you schedule a laundry pickup. What laundry service do you need? (e.g., Wash & Fold, Dry Cleaning, Ironing)"
+  utter_ask_service_type:
+    - text: "What laundry service do you need? (e.g., Wash & Fold, Dry Cleaning, Ironing)"
+  utter_ask_type:
+    - text: "What type of items? (e.g., Clothes, Bedding, Shoes, Other)"
+  utter_ask_pickup_address:
+    - text: "What is the pickup address?"
+  utter_ask_pickup_date:
+    - text: "What date should we pick up your laundry? (e.g., 2025-11-23)"
+  utter_ask_pickup_time:
+    - text: "What time should we pick up your laundry? (e.g., 10:00 AM, 2:00 PM)"
+  utter_confirm_order:
+    - text: "Thank you! Your laundry pickup is scheduled for {pickup_date} at {pickup_time} at {pickup_location} for {service_type} ({type}). Is this correct? (yes/no)"
+  utter_order_complete:
+    - text: "Your order has been placed! We'll see you on {pickup_date} at {pickup_time} at {pickup_location}. Thank you for choosing ChapChap Laundry!"
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
+slots:
+  service_type:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_text
+  type:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_text
+  pickup_date:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_text
+  pickup_time:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_text
+  pickup_location:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_text
+  pickup_address:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_text

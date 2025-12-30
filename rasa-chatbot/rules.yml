@@ -1,0 +1,63 @@
+version: "3.1"
+
+rules:
+- rule: Start order pickup flow
+  steps:
+  - intent: order_pickup
+  - action: utter_order_pickup
+
+- rule: Ask for service type
+  steps:
+  - action: utter_ask_service_type
+
+- rule: Ask for type
+  condition:
+  - slot_was_set:
+      - service_type
+  steps:
+  - action: utter_ask_type
+
+- rule: Ask for pickup date
+  condition:
+  - slot_was_set:
+      - type
+  steps:
+  - action: utter_ask_pickup_date
+
+- rule: Ask for pickup time
+  condition:
+  - slot_was_set:
+      - pickup_date
+  steps:
+  - action: utter_ask_pickup_time
+
+- rule: Ask for pickup location
+  condition:
+  - slot_was_set:
+      - pickup_time
+  steps:
+  - action: utter_ask_pickup_address
+  - action: utter_ask_pickup_location
+
+- rule: Confirm order
+  condition:
+  - slot_was_set:
+      - pickup_time
+      - pickup_date
+      - type
+      - service_type
+      - pickup_location
+  steps:
+  - action: utter_confirm_order
+
+- rule: Complete order
+  condition:
+  - slot_was_set:
+      - service_type
+      - type
+      - pickup_date
+      - pickup_time
+      - pickup_location
+  - intent: affirm
+  steps:
+  - action: utter_order_complete

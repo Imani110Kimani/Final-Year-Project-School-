@@ -1,0 +1,29 @@
+.lively-hero {
+  animation: livelyGradient 8s ease-in-out infinite alternate;
+}
+
+@keyframes livelyGradient {
+  0% {
+    background: linear-gradient(120deg, #f7b42c 0%, #2ebf91 100%);
+  }
+  100% {
+    background: linear-gradient(120deg, #2ebf91 0%, #f7b42c 100%);
+  }
+}
+
+.fade-in-section {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeInUp 0.8s ease forwards;
+  animation-delay: 0.2s;
+  background: var(--card-bg, #fff);
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

@@ -1,0 +1,160 @@
+version: "3.1"
+
+nlu:
+- intent: order_pickup
+  examples: |
+    - I want to schedule a pickup
+    - Can you pick up my laundry?
+    - I need my clothes picked up
+    - Schedule a laundry pickup
+    - I want to order laundry service
+    - Can I book a pickup?
+    - Please collect my laundry
+    - Pickup my laundry
+    - Arrange a pickup for me
+    - I need laundry pickup
+    - I want to order a pickup
+    - Can you come for my clothes?
+    - I want my clothes washed and picked up
+    - I need a laundry collection
+    - Book a laundry pickup for me
+    - I want to place a laundry order
+    - I want to use your pickup service
+    - How do I schedule a pickup?
+    - How do I order laundry pickup?
+    - I want to use the pickup option
+    - Pickup service please
+    - Can you collect my laundry today?
+    - I want to book a laundry pickup for tomorrow
+    - I need my bedding picked up
+    - Can you pick up from Qwetu Hostels?
+    - I want to schedule a pickup for 10am
+    - I want to use the laundry pickup
+    - Pickup request
+    - Laundry pickup order
+    - I want to request a pickup
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - hello there
+    - good morning
+    - good evening
+    - moin
+    - hey there
+    - let's go
+    - hey dude
+    - goodmorning
+    - goodevening
+    - good afternoon
+- intent: goodbye
+  examples: |
+    - cu
+    - good by
+- intent: ask_opening_hours
+  examples: |
+    - What time do you open?
+    - Mnakuwa mnafungua saa ngapi?
+    - When do you close?
+    - Saa ngapi mnafungua na kufunga?
+    - Opening hours ni gani?
+    - Are you open on weekends?
+    - Mnashugulika weekends?
+    - Do you work on public holidays?
+    - Mnashugulika siku za holiday?
+
+- intent: ask_order_process
+    - How do I place an order?
+    - Naweza aje kuorder?
+    - How can I request laundry service?
+    - Nitaweka order aje?
+    - What is the process for booking?
+    - Booking process iko aje?
+    - How do I schedule a pickup?
+    - Naweza arrange pickup aje?
+
+- intent: ask_pickup_delivery
+  examples: |
+    - Mnakuja kuchukua nguo?
+    - Is delivery available?
+    - Mnafanya delivery?
+    - How long does delivery take?
+    - Delivery inachukua muda gani?
+    - Can you deliver to my home?
+    - Mnaweza niletea nguo home?
+    - Do you charge for delivery?
+    - Delivery ni free ama nalipa?
+
+- intent: ask_payment_methods
+  examples: |
+    - How do I pay?
+    - Mnaccept mpesa?
+    - Do you take cash?
+    - Naweza lipa na card?
+    - Payment methods ni gani?
+    - Mnapokea cash?
+    - Can I pay after delivery?
+    - Naweza lipa baada ya delivery?
+    - Do you have till number?
+    - Mpesa till number ni gani?
+
+- intent: ask_services
+  examples: |
+    - What services do you offer?
+    - Mnafanya nini hapa?
+    - Do you do dry cleaning?
+    - Mnafua carpets?
+    - Do you iron clothes?
+    - Mnafua na kupiga pasi?
+    - Do you clean shoes?
+    - Mnafua viatu?
+    - Can you wash blankets?
+    - Mnafua blankets?
+
+- intent: ask_location
+  examples: |
+    - Where are you located?
+    - Location yenu iko wapi?
+    - Mko area gani?
+    - How do I find you?
+    - Mko karibu na wapi?
+    - Can I drop off clothes?
+    - Naweza leta nguo mwenyewe?
+    - Do you have branches?
+    - Mna branches zingine?
+
+- intent: ask_turnaround_time
+  examples: |
+    - How long does laundry take?
+    - Inachukua muda gani kufua?
+    - When will my clothes be ready?
+    - Nguo zitakuwa tayari lini?
+    - Turnaround time ni gani?
+    - How fast can I get my clothes?
+    - Nguo zangu zitakuwa tayari after how long?
+
+- intent: ask_contact
+  examples: |
+    - How can I contact you?
+    - Naweza wapata aje?
+    - Do you have a phone number?
+    - Nambari ya simu ni gani?
+    - Can I WhatsApp you?
+    - Mko WhatsApp?
+    - Email address yenu ni gani?
+    - How do I reach customer care?
+- intent: inform_phone
+  examples: |
+    - 254708374149
+    - 254712345678
+    - My number is 254701234567
+    - Here is my phone: 254798765432
+    - 254768600903
+- intent: initiate_payment
+  examples: |
+    - I want to pay
+    - Make a payment
+    - Pay for my order
+    - I want to pay for laundry
+    - How do I pay?

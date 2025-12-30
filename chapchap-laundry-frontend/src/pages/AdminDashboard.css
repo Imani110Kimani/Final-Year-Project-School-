@@ -1,0 +1,40 @@
+/* AdminDashboard styles - generated placeholder */
+
+/* Add your custom styles for the admin dashboard here */
+
+body {
+  background: #f7fafc;
+}
+
+/* Example card style */
+.dashboard-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(34,51,84,0.06);
+  padding: 24px;
+  margin-bottom: 12px;
+}
+
+/* Responsive: shrink cards and graphics on small screens */
+@media (max-width: 768px) {
+  .dashboard-card {
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    font-size: 15px;
+  }
+  .dashboard-card span {
+    font-size: 15px !important;
+  }
+  .recharts-wrapper {
+    width: 100% !important;
+    min-width: 0 !important;
+    height: 180px !important;
+    max-width: 100vw !important;
+  }
+  .ant-typography {
+    font-size: 18px !important;
+  }
+}
+
+/* Add more styles as needed */

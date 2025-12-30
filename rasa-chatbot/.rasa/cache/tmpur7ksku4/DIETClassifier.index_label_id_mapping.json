@@ -1,0 +1,12 @@
+{
+  "0": "ask_contact",
+  "1": "ask_location",
+  "2": "ask_opening_hours",
+  "3": "ask_payment_methods",
+  "4": "ask_pickup_delivery",
+  "5": "ask_services",
+  "6": "ask_turnaround_time",
+  "7": "goodbye",
+  "8": "greet",
+  "9": "order_pickup"
+}

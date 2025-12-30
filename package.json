@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "sequelize-cli": "^6.6.3"
+  },
+  "dependencies": {
+    "multer": "^2.0.2",
+    "recharts": "^3.5.1"
+  }
+}

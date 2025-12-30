@@ -1,0 +1,351 @@
+/* Modern form and table styles for Customer Portal */
+.modern-form {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(34,51,84,0.07);
+  padding: 32px;
+  margin-bottom: 32px;
+}
+
+.modern-table .ant-table-container {
+  border-radius: 14px !important;
+  box-shadow: 0 4px 16px rgba(34,51,84,0.07);
+}
+.modern-table .ant-table-thead > tr > th {
+  background: #f6f8fa;
+  font-weight: 600;
+  color: #223354;
+  font-size: 16px;
+}
+.modern-table .ant-table-tbody > tr > td {
+  font-size: 15px;
+  color: #223354;
+}
+.modern-table .ant-table-tbody > tr:hover > td {
+  background: #e6f7ff;
+}
+
+:root {
+  --primary-color: #223354;
+  --primary-accent: #2DE2C5;
+  --sidebar-bg: #223354;
+  --sidebar-active: #2DE2C5;
+  --sidebar-text: #fff;
+  --sidebar-hover: #1a253a;
+  --card-bg: #fff;
+  --card-radius: 18px;
+  --card-shadow: 0 4px 24px 0 rgba(34, 51, 84, 0.10);
+  --font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  --stat-green: #1ecb8c;
+  --stat-red: #ff4d4f;
+  --stat-blue: #2DE2C5;
+}
+
+.ripple-btn {
+  transition: box-shadow 0.18s, transform 0.13s;
+}
+.ripple-btn:active {
+  transform: scale(0.96);
+  box-shadow: 0 1px 4px 0 rgba(24, 144, 255, 0.10);
+}
+/* Dynamic animated background for dashboard */
+.dashboard-bg-animated {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+  pointer-events: none;
+  background: linear-gradient(120deg, #e6f7ff 0%, #fffbe6 100%, #f0f5ff 80%);
+  background-size: 200% 200%;
+  animation: dashboardGradientMove 18s ease-in-out infinite;
+  opacity: 0.7;
+}
+
+@keyframes dashboardGradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+/* Ripple effect for buttons */
+.ripple-btn {
+  position: relative;
+  overflow: hidden;
+}
+.ripple-btn .ripple {
+  position: absolute;
+  border-radius: 50%;
+  transform: scale(0);
+  animation: ripple-effect 0.5s linear;
+  background: rgba(24, 144, 255, 0.18);
+  pointer-events: none;
+}
+@keyframes ripple-effect {
+  to {
+    transform: scale(2.5);
+    opacity: 0;
+  }
+}
+/* Dashboard Card Entrance Animations */
+@keyframes dashboardFadeIn {
+  from { opacity: 0; transform: translateY(32px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+.dashboard-animate-in {
+  animation: dashboardFadeIn 0.7s cubic-bezier(.4,1.3,.6,1);
+}
+/* Interactive Card Styles */
+.dashboard-card, .elevated-card {
+  transition: box-shadow 0.25s, transform 0.18s;
+  cursor: pointer;
+}
+.dashboard-card:hover, .elevated-card:hover, .dashboard-card:focus, .elevated-card:focus {
+  box-shadow: 0 4px 24px rgba(24, 144, 255, 0.13), 0 1.5px 6px rgba(0,0,0,0.07);
+  transform: translateY(-2px) scale(1.025);
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+.dashboard-card:active, .elevated-card:active {
+  transform: scale(0.98);
+  box-shadow: 0 2px 8px rgba(24, 144, 255, 0.10);
+}
+/* Accessibility: focus styles and color contrast */
+:focus {
+  outline: 2px solid var(--primary-color) !important;
+  outline-offset: 2px;
+}
+
+.ant-btn:focus, .ant-btn-primary:focus, .ant-btn-danger:focus, .ant-btn-dashed:focus {
+  box-shadow: 0 0 0 2px rgba(24,144,255,0.18) !important;
+}
+
+/* Ensure sufficient color contrast for text on colored backgrounds */
+.ant-layout-header, .ant-menu-dark, .ant-menu-dark .ant-menu-item {
+  color: #fff !important;
+}
+/* Visual hierarchy: section dividers, card elevation, section spacing */
+.section-divider {
+  border: none;
+  border-top: 2px solid var(--background-color);
+  margin: var(--space-xl) 0 var(--space-lg) 0;
+}
+
+.section {
+  margin-bottom: var(--space-xl);
+  padding-bottom: var(--space-lg);
+}
+
+.elevated-card {
+  box-shadow: 0 6px 24px rgba(24,144,255,0.13) !important;
+  border-radius: var(--border-radius) !important;
+  background: var(--card-bg) !important;
+}
+/* Responsive cards, forms, and typography */
+@media (max-width: 768px) {
+  .ant-card, .ant-form, .ant-typography {
+    border-radius: 10px !important;
+    font-size: 0.98rem !important;
+  }
+  .ant-card {
+    margin-bottom: var(--space-md) !important;
+  }
+  .ant-form {
+    padding: var(--space-sm) !important;
+  }
+  h1, .ant-typography h1, .ant-typography-h1 {
+    font-size: 2rem !important;
+  }
+  h2, .ant-typography h2, .ant-typography-h2 {
+    font-size: 1.5rem !important;
+  }
+  h3, .ant-typography h3, .ant-typography-h3 {
+    font-size: 1.15rem !important;
+  }
+}
+/* Enhanced fade-in and transitions */
+.fade-in-section {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeInUp 0.8s ease forwards;
+  animation-delay: 0.2s;
+  background: var(--card-bg, #fff);
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  transition: box-shadow 0.3s, background 0.3s, transform 0.3s;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Card and input transitions */
+.ant-card, .ant-input, .ant-select-selector, .ant-picker {
+  transition: box-shadow 0.2s, border-color 0.2s, background 0.2s, transform 0.2s;
+}
+.ant-card:hover {
+  box-shadow: 0 6px 24px rgba(24,144,255,0.13);
+  transform: translateY(-2px) scale(1.02);
+}
+.ant-input:focus, .ant-select-focused .ant-select-selector, .ant-picker-focused {
+  border-color: var(--primary-color) !important;
+  box-shadow: 0 0 0 2px rgba(24,144,255,0.13);
+}
+/* Consistent button styles */
+.ant-btn-primary {
+  background: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+  font-weight: var(--font-weight-medium);
+  border-radius: var(--border-radius);
+  box-shadow: 0 2px 8px rgba(24,144,255,0.08);
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.ant-btn-primary:hover, .ant-btn-primary:focus {
+  background: #176fd6 !important;
+  border-color: #176fd6 !important;
+  box-shadow: 0 4px 16px rgba(24,144,255,0.15);
+}
+.ant-btn-primary:active {
+  background: #1256a6 !important;
+  border-color: #1256a6 !important;
+}
+
+.ant-btn-danger {
+  background: #ff4d4f !important;
+  border-color: #ff4d4f !important;
+  color: #fff !important;
+  font-weight: var(--font-weight-medium);
+  border-radius: var(--border-radius);
+}
+.ant-btn-danger:hover, .ant-btn-danger:focus {
+  background: #d9363e !important;
+  border-color: #d9363e !important;
+}
+.ant-btn-danger:active {
+  background: #a61d24 !important;
+  border-color: #a61d24 !important;
+}
+
+.ant-btn-dashed {
+  border-radius: var(--border-radius);
+  font-weight: var(--font-weight-medium);
+}
+.ant-btn-dashed:hover, .ant-btn-dashed:focus {
+  border-color: var(--primary-color) !important;
+  color: var(--primary-color) !important;
+}
+/* Centralized theme variables for consistent branding */
+:root {
+  --primary-color: #1890ff;
+  --secondary-color: #faad14;
+  --background-color: #f6faff;
+  --card-bg: #fff;
+  --card-bg-alt: #fffbe6;
+  --text-color: #222;
+  --text-color-light: #555;
+  --header-bg: #001529;
+  --header-text: #fff;
+  --border-radius: 16px;
+  --box-shadow: 0 2px 12px rgba(24,144,255,0.07);
+  --font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+
+  /* Typography scale */
+  --font-size-h1: 2.5rem;
+  --font-size-h2: 2rem;
+  --font-size-h3: 1.5rem;
+  --font-size-h4: 1.2rem;
+  --font-size-body: 1rem;
+  --font-size-caption: 0.92rem;
+  --font-weight-bold: 700;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+}
+
+body {
+  font-size: var(--font-size-body);
+  color: var(--text-color);
+  font-family: var(--font-family);
+  background: var(--background-color);
+}
+
+h1, .ant-typography h1, .ant-typography-h1 {
+  font-size: var(--font-size-h1) !important;
+  font-weight: var(--font-weight-bold) !important;
+  margin-bottom: var(--space-lg);
+}
+h2, .ant-typography h2, .ant-typography-h2 {
+  font-size: var(--font-size-h2) !important;
+  font-weight: var(--font-weight-bold) !important;
+  margin-bottom: var(--space-md);
+}
+h3, .ant-typography h3, .ant-typography-h3 {
+  font-size: var(--font-size-h3) !important;
+  font-weight: var(--font-weight-medium) !important;
+  margin-bottom: var(--space-sm);
+}
+h4, .ant-typography h4, .ant-typography-h4 {
+  font-size: var(--font-size-h4) !important;
+  font-weight: var(--font-weight-medium) !important;
+  margin-bottom: var(--space-xs);
+}
+p, .ant-typography, .ant-typography p {
+  font-size: var(--font-size-body) !important;
+  color: var(--text-color-light);
+  margin-bottom: var(--space-sm);
+}
+.caption, .ant-typography-caption {
+  font-size: var(--font-size-caption) !important;
+  color: var(--text-color-light);
+}
+
+/* Utility spacing classes */
+.mb-lg { margin-bottom: var(--space-lg) !important; }
+.mb-md { margin-bottom: var(--space-md) !important; }
+.mb-sm { margin-bottom: var(--space-sm) !important; }
+.mb-xs { margin-bottom: var(--space-xs) !important; }
+
+
+/* Responsive header and nav */
+@media (max-width: 768px) {
+  .ant-layout-header {
+    padding: 0 !important;
+    min-height: 56px !important;
+  }
+  .ant-layout-header > div {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    padding: 0 12px !important;
+    min-height: 56px !important;
+  }
+  .ant-menu-horizontal {
+    font-size: 15px !important;
+    margin-left: 0 !important;
+    width: 100% !important;
+  }
+  .ant-menu-horizontal .ant-menu-item {
+    padding: 0 10px !important;
+  }
+  .ant-layout-header img {
+    height: 32px !important;
+    width: 32px !important;
+  }
+  .ant-layout-header span {
+    font-size: 18px !important;
+  }
+}

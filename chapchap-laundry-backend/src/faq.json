@@ -1,0 +1,50 @@
+[
+  {
+    "question": "What services do you offer?",
+    "answer": "We offer wash & fold, dry cleaning, ironing, and room service laundry."
+  },
+  {
+    "question": "How do I schedule a pickup?",
+    "answer": "You can schedule a pickup through our app or website by selecting your preferred date, time, and location."
+  },
+  {
+    "question": "What are your pickup and delivery times?",
+    "answer": "Our pickup and delivery times are from 8:00 AM to 8:00 PM, Monday to Saturday."
+  },
+  {
+    "question": "How much does each service cost?",
+    "answer": "Prices vary by service. For example, Wash & Fold is KSh 300 per load, Dry Cleaning is KSh 500 per item, and Ironing is KSh 200 per 10 items."
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "answer": "We accept M-Pesa, credit/debit cards, and cash on delivery."
+  },
+  {
+    "question": "How can I track my order?",
+    "answer": "You can track your order status in the customer portal under 'Track Status'."
+  },
+  {
+    "question": "How long does laundry take?",
+    "answer": "Most orders are completed within 24-48 hours, depending on the service."
+  },
+  {
+    "question": "What if my order is delayed?",
+    "answer": "If your order is delayed, please contact our support team for assistance."
+  },
+  {
+    "question": "How do I contact customer support?",
+    "answer": "You can reach us via the support chat in the portal or call our hotline at 0700-123-456."
+  },
+  {
+    "question": "What areas do you serve?",
+    "answer": "We currently serve Nairobi and surrounding areas."
+  },
+  {
+    "question": "How do you ensure clothes are not mixed with others?",
+    "answer": "Each order is processed separately and tagged to ensure your clothes are never mixed with others."
+  },
+  {
+    "question": "What if an item is lost or damaged?",
+    "answer": "Please report any lost or damaged items within 24 hours of delivery. We will investigate and resolve the issue promptly."
+  }
+]
