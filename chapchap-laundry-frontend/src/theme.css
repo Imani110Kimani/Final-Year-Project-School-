@@ -26,19 +26,25 @@
 }
 
 :root {
-  --primary-color: #223354;
-  --primary-accent: #2DE2C5;
-  --sidebar-bg: #223354;
-  --sidebar-active: #2DE2C5;
-  --sidebar-text: #fff;
-  --sidebar-hover: #1a253a;
-  --card-bg: #fff;
+  --primary-color: #81A6C6; /* soft blue */
+  --secondary-color: #AACDDC; /* pastel sky */
+  --accent-color: #D2C4B4; /* warm cream */
+  --background-color: #F3E3D0; /* subtle beige background */
+  --card-bg: #FFFFFF;
+  --card-bg-alt: #F3E3D0; /* warm cream for alt card */
   --card-radius: 18px;
-  --card-shadow: 0 4px 24px 0 rgba(34, 51, 84, 0.10);
+  --card-shadow: 0 4px 24px 0 rgba(129, 166, 198, 0.2);
+  --box-shadow: 0 8px 32px rgba(129, 166, 198, 0.15);
   --font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
   --stat-green: #1ecb8c;
   --stat-red: #ff4d4f;
-  --stat-blue: #2DE2C5;
+  --stat-blue: #81A6C6;
+  --sidebar-bg: #81A6C6;
+  --sidebar-active: #AACDDC;
+  --sidebar-text: #FFFFFF;
+  --sidebar-hover: #D2C4B4;
+  --header-bg: var(--primary-color);
+  --header-text: #FFFFFF;
 }
 
 .ripple-btn {

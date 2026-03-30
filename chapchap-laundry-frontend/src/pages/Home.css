@@ -4,10 +4,10 @@
 
 @keyframes livelyGradient {
   0% {
-    background: linear-gradient(120deg, #f7b42c 0%, #2ebf91 100%);
+    background: linear-gradient(120deg, #FF6B6B 0%, #4ECDC4 100%);
   }
   100% {
-    background: linear-gradient(120deg, #2ebf91 0%, #f7b42c 100%);
+    background: linear-gradient(120deg, #4ECDC4 0%, #FF6B6B 100%);
   }
 }
 
@@ -17,8 +17,14 @@
   animation: fadeInUp 0.8s ease forwards;
   animation-delay: 0.2s;
   background: var(--card-bg, #fff);
-  border-radius: var(--border-radius);
-  box-shadow: var(--box-shadow);
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.fade-in-section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 32px rgba(255, 107, 107, 0.15);
 }
 
 @keyframes fadeInUp {
@@ -26,4 +32,39 @@
     opacity: 1;
     transform: none;
   }
+}
+
+.card-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 40px rgba(255, 107, 107, 0.2);
+}
+
+.hero-button {
+  transition: all 0.3s ease;
+}
+
+.hero-button:hover {
+  transform: scale(1.05);
+}
+
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: translateY(30px) scale(0.8);
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.bounce-text {
+  animation: bounceIn 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
