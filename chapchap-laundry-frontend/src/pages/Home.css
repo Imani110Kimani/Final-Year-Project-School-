@@ -4,10 +4,10 @@
 
 @keyframes livelyGradient {
   0% {
-    background: linear-gradient(120deg, #FF6B6B 0%, #4ECDC4 100%);
+    background: linear-gradient(120deg, #D2C4B4 0%, #D2C4B4 100%);
   }
   100% {
-    background: linear-gradient(120deg, #4ECDC4 0%, #FF6B6B 100%);
+    background: linear-gradient(120deg, #D2C4B4 0%, #D2C4B4 100%);
   }
 }
 
@@ -67,4 +67,81 @@
 
 .bounce-text {
   animation: bounceIn 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.shipping-icon-animate {
+  animation: shippingSlide 1s ease-out forwards;
+}
+
+@keyframes shippingSlide {
+  0% {
+    opacity: 0;
+    transform: translateX(-30px) scale(0.8);
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+.thumbsup-icon-animate {
+  animation: thumbsupBounce 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@keyframes thumbsupBounce {
+  0% {
+    opacity: 0;
+    transform: translateY(30px) scale(0.8);
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(-10px) scale(1);
+  }
+}
+
+.schedule-icon-animate {
+  animation: scheduleDance 0.8s ease-in-out forwards;
+}
+
+@keyframes scheduleDance {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  25% {
+    transform: rotate(-15deg) scale(1.1);
+  }
+  50% {
+    transform: rotate(15deg) scale(1);
+  }
+  75% {
+    transform: rotate(-10deg) scale(1.1);
+  }
+  100% {
+    transform: rotate(0deg) scale(1);
+  }
+}
+
+.service-area-card {
+  animation: fadeInOutCard 0.6s ease-in-out;
+}
+
+@keyframes fadeInOutCard {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
 }
